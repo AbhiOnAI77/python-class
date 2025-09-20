@@ -1,0 +1,624 @@
+18_August_2025
+==============
+
+Python to be used here:
+    -> Full Stack
+    -> Data Analytics / Data Science / Data Engineering
+    -> Cloud / DevOps 
+
+Basic and Advanced Python Modules will be taught in 30-35 days.
+(See digital edify website for module details)
+
+-> Basic Python 
+    Python Introduction & Setup 
+    (Python's applicability across various domains 
+    Installation, environment setup, and path configuration
+    Writing and executing the first Python script)
+
+    Python Fundamentals
+    (Keywords, Identifiers, and basic syntax 
+     Variables, Data Types, and Operators
+     Introduction to Input/Output operations)
+
+    Control Structures & Functions
+    (Conditional Statements: If, Elif, Else
+     Loops: For, While, and control flow mechanisms 
+     Understanding and defining Functions in Python)
+
+    Strings and Collections
+    (String operations and manipulations 
+     Lists and their operations 
+     Introduction to Tuples and Sets)
+
+    Diving Deeper into Collections
+    (Detailed exploration of Dictionaries
+     Frozen Sets and their use-cases
+     Advanced list comprehensions)
+
+-> Advanced Python
+    Advanced Collections & Sequences
+    (Advanced methods in Lists, Tuples, and Dictionaries
+    Sets, Frozen Sets, and operations
+    Comprehensive look into Python Collections)
+
+    Functional Programming in Python
+    (Exploring types of Functions and Arguments
+     Lambda functions and their applications
+     Map, Reduce, and Filter functions)
+
+    File Handling and Modules
+    (File operations and handling different file formats
+     Working with Excel and CSV files in Python
+     Understanding and using Python Modules and Packages)
+
+    Object-Oriented Programming
+    (Deep dive into Classes, Objects, and Methods
+     Constructors, Destructors, and Types of Methods
+     Inheritance, Polymorphism, and Encapsulation)
+
+    Exception Handling & Regular Expressions
+    (Exception Handling: Try, Except, Finally
+     Creating and using Custom Exceptions
+     Utilizing Regular Expressions for pattern matching)
+
+-> Python
+    -> It is a Programming Language 
+
+    -> Why do we need it as a programming language?
+
+        - To communicate with Machines
+        - Give commands (instructions) to computer
+        - Computers don't understand English BUT computers understand binary Language (this type of language is low-level - for embedded systems)
+          "My name is Abhishek" in binary is: 01001101 01111001 00100000 01101110 01100001 01101101 01100101 00100000 01101001 01110011 00100000 01000001 01100010 01101000 01101001 01110011 01101000 01100101 01101011
+        - However, Python is a HIGH-LEVEL programming language (Data Science, Data Engineering, Cloud, DevOps all use high-level programming languages)
+          See google docs for comparison between HIGH-LEVEL and LOW-LEVEL programming languages.
+
+    -> General-purpose Programming Language (Python)
+
+        -> For desktop applications
+        -> Web Applications (Django, Flask, FAST API etc.)
+        -> Automation Scripts (Cloud / DevOps)
+        -> Functional-based Approach (Filters, reduce, maps etc.) - applied in data science domain
+
+    -> Domain-specific Programming Language
+
+        -> SQL - Manage databases using a language
+        -> HTML, CSS 
+
+-> Programming Paradigms for Python
+    -> A style or approach used in programming to solve problems and structure code.
+    -> Python supports a multi-paradigm approach to solve problems:
+
+        -> Imperative (How To Do)
+
+           Python with OOPS
+           
+           Example: 
+           function getUserEmails($users) {
+            $emails = [];
+           }
+
+           for ($i = 0; $i <count($users); $i++) {
+            $user = $users[$i];
+           }
+
+           if ($user ->email !== null) {
+            $emails[] = $user->email;
+           }
+           
+           return $emails; 
+
+        -> Declarative (What To Do) 
+
+            -> Functional Programming 
+        
+           Example: 
+           SELECT email FROM users WHERE email IS NOT NULL
+
+19_August_2025
+==============
+
+    -> Hardware
+
+        -> i3/ i5 Processor
+        -> 8 GB RAM
+        -> 250 GB SSD/HDD
+
+    -> Software
+
+        -> System Software
+            -> Windows / Linux / Unix (MacOS)
+
+            -> Install Python X (called Python Interpreter) - choose the version with the farthest "End of Support" date
+                    - Making our system capable of running Python code
+
+            -> Install IDE (Integrated Development Environment - provides comprehensive facilities for software development) 
+            (VS Code will be used in this course)
+                    - We have support for: 
+                        -> Auto-code completion
+                        -> Syntax highlighting
+                        -> External extensions support
+                        -> Debugging, build related tools
+               
+            -> Install Git (Version Control System - Code Tracking: 
+                            There are 3 scenarios (1) Code doesn't work (2) Code partially works (3) Code perfectly works
+                            Version control allows us to track and separate code that falls under the three scenarios above
+                            and view the list of developers who are working on the project)
+                            Additional Remarks: 
+                            (a) Source code is present on websites, source code is uploaded on GitHub
+                            (b) commits = changes made to code
+                            (c) "1,224,147 ++" = means those many new lines of code are added by a particular developer. 
+                                Similarly, "728,651 --" means those many new lines of code are removed by a particular developer.
+                            
+                    -> Git is a client software that tracks source code in your workstation (your office laptop)
+                    -> Tracked code will be uploaded to GitHub
+    
+        -> We need to setup GitHub Accounts
+            -> Storing Source Code
+            -> Integrate GitHub Account with Git & IDE
+
+20_August_2025
+==============
+Version Control System (VCS)
+
+Version Control = Revision Control = Source Control
+    -> A system that helps to keep track of changes made to a file or a set of files 
+       (computer programs, website files, docs etc.) over time.
+
+    -> Git: We use GIT to KEEP TRACK OF CHANGES made to files in laptops. 
+    -> GitHub: We use GITHUB to STORE CODE from all deelopers in the project in a centralized place.
+
+    -> A coding project are called 'REMOTE REPOSITORY' on GitHub 
+        -> A unique URL is generated for each remote repository that developers use to clone (copy) to their Machines
+        -> If a project is on GitHub, it's called a "REMOTE REPOSITORY". 
+           Whereas, if a project is on a developer's workstation, it's called a "LOCAL REPOSITORY"
+    
+    Clone: From remote to local repository
+    Push: From local to remote repository 
+    (Continue from 20-Aug-25 36:10)
+    Commit: Any change made inside your project (each commit has an ID)
+
+    Repos that can be created: (1) Learning basic Python (2) Learning Python for Data Science 
+                               (3) Learning Web Applications Use Case of Python (4) Learning Automation/DevOps part of Python
+
+    Repo now in `Python` is called a 'Local Repository'.
+
+    Staging Area: Think of it as "Moving a product from cart to checked out", meaning pushing the good code to GitHub repo 
+    
+    Staged Changes vs Changes (Wishlist):
+    Changes in the Cart
+    (Continue from 20-Aug-25 1:09:34)
+
+
+
+
+
+
+
+
+21_August_2025
+==============
+
+
+22_August_2025
+==============
+
+
+23_August_2025
+==============
+
+
+
+5_September_2025 
+================
+
+Task: Tuition Discount Calculation 
+      Create a Python program to calculate the tuition fee Discount
+      for discount based on their grade levels and academic performance
+    
+Use user input for the following information:
+    Student's name
+    Student's grade level (1-12)
+    Base tuition fee
+    Discount percentage
+    Academic topper status (e.g. whether the student is an academic topper or not)
+
+Determine the discount based on the following rules: 
+    For students in grades 9 to 12: 
+        - If they are academic toppers, apply a 20% discount, otherwise apply a 10% discount
+    For students in grades 6 to 8: 
+        - Apply a 5% discount
+    For grades below 6: 
+        - Apply no discount
+
+Additional Discounts:
+    For grade 10, add an additional discount of 3%
+    For grade 12, add an additional 5% discount
+    No additional discounts for other grades
+
+Calculate the final tuition fee after applying the discount: 
+    Calculate discount amount
+    Calculate fina fee 
+
+Output following: 
+    Student name
+    Grade level
+    Academic Topper Status (Y/N)
+    Base tuition fee (we can set it to a figure or allow the user to input this as part of a dynamic function)
+    Total discount percentage
+    Discount amount saved
+    Final tuition fee after discount
+
+
+-> Nested Conditionals: Conditionals inside Conditionals
+
+-> Looping Statements (Iterative Statements)
+    -> Used to execute a block of code repeatedly, based on a condition.
+       (Typically used for repetitive tasks and automation tasks)
+    
+    -> `while` loop: Runs a block of code as long as the specified condition is true.
+    -> `for` loop: Used to iterate over a sequence (strings, lists, tuples, range etc.)
+    -> dir(): Used to list all the valid attributes and functionalities 
+              ## this is like right-clicking a file to see the properties of an object 
+              ## look for __iter__ to validate whether an object is iterable
+              The __iter__() function in Python returns an iterator for the given object
+
+    -> range(): Used to generate a sequence of numbers
+
+    for num in range(10): 
+        print(num)
+    
+    for num in range(10):
+        print("Hi")
+
+
+06_September_2025
+=================
+
+    -> range(start,stop,step)
+
+        -> start: starting value by default is 0
+        -> stop: ending value (this value is excluded)
+        -> step: how you want to increment (defaul is 1)
+
+    -> few examples
+
+        -> range(5): 0 1 2 3 4
+        -> range(1,6): 1 2 3 4 5
+        -> range(1,6,1): 1 2 3 4 5
+        -> range(2,10,2): 2 4 6 8
+
+        To do the step reverse, use -1: 
+
+        -> range(10,1,-1): 10 9 8 7 6 5 4 3 2
+        -> range(10,1,-2): 10 8 6 4 2
+
+    -> Nested Loops
+    for i in range(1,4):
+        for j in range(1,4):
+            print(f"{i} x {j} = {i * j}")
+        print("---")
+
+    # Nested Loops
+    i = 1
+    while i < 4:
+        j = 1
+        while j < 4:
+        print(f"{i} x {j} = {i * j}")
+        j += 1
+    print("---")
+    i += 1
+
+    -> Branching Statements (Jump Statements)
+
+        -> Used to control the flow of iterations inside the loops 
+            -> break: exits the loop entirely 
+            -> continue: skips the current iteration and continue the loop
+            -> pass: does nothing, generally used as place holder
+
+            #Example for pass below
+            for num in range(5):
+                if num == 3:
+                    print("Now after one week, I got my functionality") # here you can use pass instead of writing this print statement to show that this block of code will be worked upon in the future
+                print(num)
+
+    -> Task : Simulate OTP Verification System
+        -> Say you are building an OTP Verification System
+        -> User will be asked to enter a 4-Digit Number
+        -> User will be given 3 attempts to enter a correct OTP
+        -> When attempts reach beyond three, say maximum attempts reached, try after 24 hours
+        -> If the OTP is correct, say Transaction Success 
+
+        Starting point of the code is: 
+        # Random OTP Simulation
+
+          import random
+          otp = random.randint(1000,9999)
+          print(otp)
+        
+08_September_2025
+=================
+
+-> Strings: One of the most important and widely used data type. ## Any input in web applications is mostly strings (Example: Instagram sign-in/sign-up)
+
+-> In Python, string is a sequence of characters enclosed within single or double quotes (we can use triple quotes also but not recommended)
+    NOTE: Triple quotes are typically used for multi-line strings.
+
+    -> If you want to include a ' (single quote) in a string, then use double quotes on the outside of the entire string
+    -> If you want to include a " (double quote) in a string, then use single quotes on the outside of the entire string
+    -> If you want to include ' (single quote) and " (double quote) in a string, then use triple quotes on the outside of the entire string
+
+
+-> Indexing in Python
+    -> Python allows you to access each character in a string using an index number
+    -> Index starts from zero (0)
+    -> Indexing goes in both positive and negative directions
+    -> text = "python"
+
+        0 1 2 3 4 5 (positive indexing)
+        ^ ^ ^ ^ ^ ^
+        p y t h o n (negative indexing)
+       -6-5-4-3-2-1
+
+    -> print(text[Index]) - this is the structure you will follow to access a character in the string
+
+    -> NOTE: If index is not given properly, it leads to Errors (IndexError: string index out of range)
+       print(text[10]) (we dont have an index 10 in the python example above)
+    
+    -> NOTE: We have a pre-defined function len() -> returns number of items in an object
+
+-> Slicing in Python: Slicing means cutting a sub-string from the original string using index
+
+    -> To access range of characters in a string 
+    -> string[start:stop:step] which is very similar to the range format given in the last class range(start,stop,step)
+        -> Only difference is use of square brackets and paranthesis and use of colons
+
+    # Make a comparison chart of string and range at home
+
+    -> string[start:stop:step]
+        start: index to start from (inclusive)
+        stop: index to stop at (exclusive)
+        step: how many character to step 
+    
+
+09_September_2025
+=================
+    -> Negative Slicing (Backward)
+    -> Positive Slicing (Forward)
+
+    -> String Immutability: Once a string is created, it cannot be changed
+       
+    -> String Formatting: 
+
+    -> String Repetition: Multiply the string using * operator
+
+    -> String Methods: String class provides multiple methods to work with string-related operations
+    
+       (Continue from 41:51)
+
+        -> Input: RAvi2KRIshna
+        -> Output: ravi2krishna@gmail.com 
+
+    user_given_email = input("Enter your Email ID:")
+
+
+10_September_2025
+=================
+    -> String Methods (Continued) 
+
+    (Continue from 08:11)
+
+
+11_September_2025
+=================
+    -> Application using
+       [Identifiers - Variables - Operators - Control Statements - ]
+
+    
+    Student Grade Tracker (Application)
+    ===================================
+
+    Student ID:
+        -> In the previous project, if I give the student ID as text it takes,
+        if I give negative number it takes, zero it takes,
+        now only take positive numbers only excluding zero. 
+
+        -> If given ID is 101, then format as EDIFY-101
+
+    Student Name
+        -> If I give student name, it accepts numbers and symbols also, but only alphabets it should accept
+
+        -> If any spaces are given at the beginning and end, remove them
+
+        -> Format like below: 
+            -> ravi krishna : Ravi Krishna
+
+        -> Name should be at least 3 characters
+
+    Email Generation
+        -> Simulate a system generated email
+        -> From given name, extract the first name
+            Ravi Krishna -> ravi 
+        -> System-generated University Email: firstname.id@university.edu
+            -> ravi.101@edify.edu
+
+    Course Fee
+        -> Take base course fee as input and ensure it's a positive number
+        -> Ask for coupon to student, apply discount based on coupon
+            PROMO -> 5000 discount
+        -> Calculate final fee after discount 
+
+    Subject Score
+        Subject score should be in between 0 - 100
+
+
+12_September_2025
+=================
+Application developed in class - see 04_strings folder -> app_improved_class.py 
+
+13_September_2025
+=================
+Application developed in class - see 04_strings folder -> app_improved_class.py 
+
+15_September_2025
+=================
+Focus is on complex data types 
+
+    -> Complex Data Types 
+       (List, Tuple, Set and Dictionaries - 
+        used to store more than one value in a variable & 
+        are called Data Structures)
+
+        -> Simple data type: One value
+        -> Complex data type: Multiple values
+
+        Complex Data Types: 
+        -> Simple Data Type: One Value 
+            data = 10
+        -> Complex Data Type: Multiple Values
+            data = [10, 20, 30, 40, 50]
+    
+    -> Again, in python to sotre more than one value, we have following classes: 
+
+        -> Lists: 
+        -> Tuples: 
+        -> Sets:
+        -> Dictionaries:
+
+    #### A. LISTS
+
+    -> List is a data structure that allows you to store multiple values in single variable
+
+    -> Lists are represented using [] or using list class
+
+    -> Accessing data in lists 
+
+        -> Like in strings, for lists we have index that starts from 0
+        -> Has both positive and negative index 
+        -> Indexing same as strings
+        -> Slicing same as strings
+        -> text = "python"
+
+Index Value   0    1     2      3    4      5 (positive indexing)
+
+List Element 10    20   30     40    50     60    
+
+Index Value  -6    -5   -4     -3    -2     -1 (negative indexing)
+
+16_September_2025
+=================
+
+-> Looping through lists
+-> Using operators on elements of lists 
+-> Conditionals with lists 
+-> Duplicates are also allowed in lists 
+-> Lists methods / operations
+    print(dir(list))
+
+-> List Characteristics 
+    -> Ordered: Lists preserve order
+    -> Mutable: Changeable/ Modifiable (append(), remove())
+    -> Duplicates allowed
+    -> Can hold different types of data (int, str, float etc.)
+
+
+17_September_2025
+=================
+-> Tuples (immutable objects stored in the format of a list)
+    -> Tuples is a data structure that allows you to store multiple values in single variable
+    -> Tuples are represented using () or using tuple class
+    -> NOTE: Tuples should be used on READ ONLY DATA (Constant/Fixed/Static)
+    -> Accessing data in tuples 
+
+        -> Like in strings, for tuples we have index that starts from 0
+        -> Has both positive and negative index 
+        -> Indexing same as strings
+        -> Slicing same as strings
+        -> text = "python"
+
+        Index Value   0    1     2      3    4      5 (positive indexing)
+
+        Tuple Element 10    20   30     40    50     60    
+
+        Index Value  -6    -5   -4     -3    -2     -1 (negative indexing)
+
+    -> Looping through tuples
+    -> Using operators on elements of tuples 
+    -> Conditionals with tuples 
+    -> Duplicates are also allowed in tuples 
+    -> Tuple methods / operations
+        count()
+        index()
+
+    -> Tuple Characteristics 
+        -> Ordered: Tuples preserve order
+        -> Immutable: Cannot be changed/modified after creation (we can only access the data via methods such as index() & count())
+        -> Duplicates allowed
+        -> Can hold different types of data (int, str, float etc.)
+        -> NOTE: Tuples should be used in READ ONLY DATA (Constant/Fixed/Static)
+
+
+18_September_2025
+=================
+
+
+19_September_2025
+=================
+    -> Dictionary Operations 
+
+    -> Dictionary Characteristics
+
+        ->Ordered: Dictionary preserves order
+        - Mutable: Changeable/Modifiable (update(), clear())
+        -> Duplicates allowed
+            -> However, keys can't be duplicates, if they are, then values will be replaced
+            -> Value can be duplicates
+        
+        -> Can hold different types of data
+            -> Keys should be immutable only
+            -> Values can be any object 
+
+        -> NOTE: Dictionaries should be used in MAPPING type of data 
+
+
+-> Sets 
+    -> Sets is a data structure which allows you to store multiple values in single variable
+        -> Sets are represented using {} or using tuple class
+        -> There are close to 16 methods you need to know in sets
+
+        -> dict = {1:100,2:200}
+        -> set = {100,200}
+
+    -> Sets are UUU
+        -> U - Unique (No duplicates, if you add they will be removed)
+        -> U - Unordered (Insertion Order is not present)
+        -> U - Unindex (since insertion order is random, there is no index)
+            -> So, no indexing and no slicing
+
+    -> Sets are used especially for set-related mathematical operations 
+        -> Union
+        -> Intersection
+        -> Difference
+        -> Symmetric Difference
+
+
+20_September_2025
+=================
+
+    -> Set Operations
+    
+    -> Set is Mutable
+    
+    -> Frozen Set is immutable
+
+    -> Set Characteristics: 
+        -> Unordered: Sets don't preserve order
+        -> Mutable: Changeable / Modifiable
+        -> Duplicates not allowed
+        -> Can hold different types of data (int, str, float etc.)
+        -> NOTE: Sets should be used in unordered / random access
+        -> Immutable Set: Frozen Set
+
+
+
+
